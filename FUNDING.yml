@@ -1,4 +1,4 @@
 github: [alejandro-vaz]
 thanks_dev: smallvec
 custom: ["https://smallvec.rs"]
-opencollective: smallvec
+opencollective: [smallvec]
